@@ -24,6 +24,7 @@ Vite mostrará una URL local (por ejemplo `http://localhost:5173`). Para abrirlo
 - Histórico público de Binance Spot y actualizaciones en vivo por WebSocket, sin API key. Si Codespaces cierra el WebSocket, usa REST cada 5 segundos mientras intenta reconectar. Se conecta solo a datos de mercado, no a órdenes.
 - Catálogo dinámico de todos los pares Binance Spot activos con cotización USDT; consulta de precios agrupada y gráfico en vivo solo para el símbolo seleccionado.
 - Indicadores iniciales: volumen, SMA 20, EMA 20 y RSI 14. Buscador de símbolos y atajos Ctrl/Cmd+K y Ctrl/Cmd+I.
+- Herramientas de dibujo en la barra lateral: cursor, línea de tendencia, línea horizontal, rectángulo, retroceso Fibonacci, texto, borrador y deshacer. Se guardan en el navegador por símbolo e intervalo.
 - Vista de acciones: catálogo dinámico de contratos BingX activos clasificados como `nonCryptoStock`, con velas públicas y actualización REST cada 5 segundos para el símbolo seleccionado. Son perpetuos de BingX, no acciones al contado ni una lista completa de todas las acciones de NYSE/Nasdaq.
 - En Codespaces, `vite.config.js` usa un proxy local para BingX. En Vercel, `api/bingx/[...path].js` y `vercel.json` enrutan las consultas públicas de solo lectura.
 
