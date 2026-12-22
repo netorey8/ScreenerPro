@@ -1,5 +1,6 @@
 {
   "rewrites": [
-    { "source": "/bingx-api/:path*", "destination": "/api/bingx/:path*" }
+    { "source": "/bingx-api/:path*", "destination": "/api/bingx/:path*" },
+    { "source": "/futures-api/:path*", "destination": "/api/binance-futures/:path*" }
   ]
 }

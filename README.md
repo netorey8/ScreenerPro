@@ -25,6 +25,7 @@ Vite mostrará una URL local (por ejemplo `http://localhost:5173`). Para abrirlo
 - Catálogo dinámico de todos los pares Binance Spot activos con cotización USDT; consulta de precios agrupada y gráfico en vivo solo para el símbolo seleccionado.
 - Indicadores iniciales: volumen, SMA 20, EMA 20 y RSI 14. Buscador de símbolos y atajos Ctrl/Cmd+K y Ctrl/Cmd+I.
 - Herramientas de dibujo en la barra lateral: cursor, tendencia, horizontal, canal paralelo, horquilla de Andrews, Fibonacci, flecha, rectángulo, texto, emoji, medición, zoom, imán, modo de dibujo continuo, bloqueo, mostrar/ocultar, borrador, deshacer y eliminar todos. Los objetos se guardan en el navegador por símbolo e intervalo.
+- Mapa de liquidaciones estimado para pares cripto que también existan como perpetuos Binance USDⓈ-M. Usa el historial público de interés abierto y velas de 5 minutos, con bandas hipotéticas de apalancamiento 5x–100x. El cálculo no conoce las posiciones ni los precios reales de liquidación de otros operadores; los niveles son una estimación del modelo y no un feed de liquidaciones confirmadas. No requiere API key.
 - Vista de acciones: catálogo dinámico de contratos BingX activos clasificados como `nonCryptoStock`, con velas públicas y actualización REST cada 5 segundos para el símbolo seleccionado. Son perpetuos de BingX, no acciones al contado ni una lista completa de todas las acciones de NYSE/Nasdaq.
 - En Codespaces, `vite.config.js` usa un proxy local para BingX. En Vercel, `api/bingx/[...path].js` y `vercel.json` enrutan las consultas públicas de solo lectura.
 
